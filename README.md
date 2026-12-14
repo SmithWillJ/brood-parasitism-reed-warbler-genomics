@@ -6,9 +6,9 @@ Manuscript available at: https://doi.org/10.1101/2025.01.06.631542
 
 Structured, by folders, as follows:
 
-A - Preliminary data processing
+A - preliminary data processing
 
-B - Generating VCFs for analyses
+B - input file generation
 
 C - Popgen structure (PCA)
 
